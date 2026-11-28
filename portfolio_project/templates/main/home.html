@@ -1,0 +1,330 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATB. — Ann Trecia Balendo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="{% static 'main/style.css' %}" />
+</head>
+<body id="top">
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand-logo">ATB.</a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button
+        id="themeToggle"
+        type="button"
+        class="theme-toggle"
+        aria-label="Toggle dark mode"
+        title="Toggle theme"
+      >
+        <span class="theme-icon" aria-hidden="true">◐</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / ABOUT SECTION -->
+    <section id="about" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+                <span class="eyebrow-line" aria-hidden="true"></span>
+                     FOURTH-YEAR BSIT STUDENT
+        </p>
+          <h1 class="hero-title">
+            I build <span class="serif-regular">practical ideas</span><br />
+            into <span class="serif-italic">digital solutions.</span>
+          </h1>
+
+          <p class="hero-bio">
+            I'm Ann Trecia Balendo, a fourth-year BSIT student with hands-on experience in full-stack web
+            workflows, Python/Django, UI layout design, and technical documentation. Alongside software
+            development, I have an academic research background, networking certifications, and community
+            leadership experience that keep my work grounded, organized, and problem-focused.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn-espresso">
+              <span>See my work</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#contact" class="btn-underline">Let's work together</a>
+          </div>
+
+          <a href="#work" class="scroll-cue">SCROLL TO EXPLORE</a>
+        </div>
+
+        <div class="hero-visual">
+          <span class="handwritten-note" aria-hidden="true">ready to learn &amp; build</span>
+
+          <div class="photo-frame">
+            <img
+              src="{% static 'images/Professional.png' %}"
+              alt="Ann Trecia Balendo"
+              class="profile-photo"
+              onerror="this.src='https://via.placeholder.com/420x520/e6dfd3/2d1e17?text=Ann+Trecia+Balendo';"
+            />
+          </div>
+
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>OPEN TO OPPORTUNITIES</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK / PROJECTS SECTION -->
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="work-header">
+          <div>
+            <p class="eyebrow">SELECTED WORK</p>
+            <h2 class="section-heading">
+              Projects built <span class="serif-italic">around real needs.</span>
+            </h2>
+          </div>
+          <p class="work-intro">
+            Full-stack systems and interface work approached with structure, clear documentation, and a
+            focus on practical outcomes.
+          </p>
+        </div>
+
+        <div class="projects-list">
+          <!-- 01 CAPESONNECT (Image Left, Details Right) -->
+          <article class="project-row">
+            <div class="project-media media-sky">
+              <div class="media-card-tilt">
+                <img
+                  src="{% static 'images/CAPESONNECT.png' %}"
+                  alt="CAPESONNECT PESO Job Matching System preview"
+                  onerror="this.src='https://via.placeholder.com/640x400/182238/f5b014?text=CAPESONNECT+Preview';"
+                />
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-meta-row">
+                <span class="project-index">01</span>
+                <div class="project-body">
+                  <p class="project-category">CAPSTONE PROJECT</p>
+                  <h3 class="project-title">CAPESONNECT</h3>
+                  <p class="project-desc">
+                    A PESO employment verification, job matching, and reporting platform serving five system
+                    roles. I handled Admin Side configurations, notification workflows, automated email
+                    verification, and administrative monitoring and referral support.
+                  </p>
+
+                  <div class="tech-tags">
+                    <span>DJANGO</span>
+                    <span>POSTGRESQL</span>
+                    <span>HTML/CSS/JS</span>
+                    <span>CLOUDINARY</span>
+                    <span>RENDER</span>
+                    <span>CHROMADB</span>
+                  </div>
+
+                  <a
+                    href="https://github.com/Shangg20"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="circle-arrow-btn"
+                    aria-label="View CAPESONNECT on GitHub"
+                  >
+                    →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 COLOR SEQUENCE GAME (Details Left, Image Right) -->
+          <article class="project-row project-row-reverse">
+            <div class="project-details">
+              <div class="project-meta-row">
+                <span class="project-index">02</span>
+                <div class="project-body">
+                  <p class="project-category">PERSONAL PROJECT</p>
+                  <h3 class="project-title">Color Sequence Game</h3>
+                  <p class="project-desc">
+                    A static desktop pattern-recognition game focused on visual sequence recall and clean,
+                    structured interface layouts planned in Figma. Built as a lightweight standalone
+                    application with straightforward interactive mechanics and clear visual presentation.
+                  </p>
+
+                  <div class="tech-tags">
+                    <span>PYTHON</span>
+                    <span>PYQT5</span>
+                    <span>FIGMA</span>
+                  </div>
+
+                  <a
+                    href="https://github.com/Shangg20/Color_Sequence_Game-Python_Static_Game.git"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="circle-arrow-btn"
+                    aria-label="View Color Sequence Game repository"
+                  >
+                    →
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-media media-umber">
+              <div class="media-card-straight">
+                <img
+                  src="{% static 'images/COLORSEQUENCE.png' %}"
+                  alt="Color Sequence Game desktop interface"
+                  onerror="this.src='https://via.placeholder.com/640x400/2b3568/ffffff?text=Color+Sequence+Game';"
+                />
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 FIND ODD ONE (Image Left, Details Right) -->
+          <article class="project-row">
+            <div class="project-media media-sky">
+              <div class="media-card-tilt">
+                <img
+                  src="{% static 'images/FINDODDONE.png' %}"
+                  alt="Find Odd One desktop game interface"
+                  onerror="this.src='https://via.placeholder.com/640x400/87c96d/1d2b16?text=Find+Odd+One';"
+                />
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-meta-row">
+                <span class="project-index">03</span>
+                <div class="project-body">
+                  <p class="project-category">DESKTOP PROJECT</p>
+                  <h3 class="project-title">Find Odd One</h3>
+                  <p class="project-desc">
+                    A static desktop pattern-recognition game focused on visual discrimination and
+                    spot-the-difference mechanics, with layouts planned in Figma. Designed as a clean,
+                    standalone desktop experience with straightforward interaction and clear visual hierarchy.
+                  </p>
+
+                  <div class="tech-tags">
+                    <span>PYTHON</span>
+                    <span>PYQT5</span>
+                    <span>FIGMA</span>
+                  </div>
+
+                  <a
+                    href="https://github.com/Shangg20/Find_Odd_One_App-Python_Static_Game.git"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="circle-arrow-btn"
+                    aria-label="View Find Odd One repository"
+                  >
+                    →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">SAY HELLO</p>
+          <h2 class="section-heading">
+            Let's build<br />
+            <span class="serif-italic">something useful.</span>
+          </h2>
+          <p class="contact-copy">
+            I'm open to internships, collaborative projects, and opportunities to apply my skills to real
+            problems. Tell me what you're working on.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:anntrecia.balendo@evsu.edu.ph" class="contact-link-item">
+              <span>anntrecia.balendo@evsu.edu.ph</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a
+              href="https://github.com/Shangg20"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link-item"
+            >
+              <span>View my GitHub</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="contactForm" method="post" action="#contact" class="editorial-form" novalidate>
+            {% csrf_token %}
+
+            <div class="field-group">
+              <label for="name">YOUR NAME</label>
+              <input id="name" name="name" type="text" placeholder="Jane Smith" required />
+            </div>
+
+            <div class="field-group">
+              <label for="email">EMAIL ADDRESS</label>
+              <input id="email" name="email" type="email" placeholder="jane@example.com" required />
+            </div>
+
+            <div class="field-group">
+              <label for="message">TELL ME ABOUT YOUR PROJECT</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="A few words about what you're working on..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-espresso submit-btn">
+              <span>Send message</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </form>
+
+          <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-bar">
+      <a href="#top" class="brand-logo">ATB.</a>
+      <p class="footer-credit">Designed and built by Ann Trecia Balendo.</p>
+      <div class="footer-links">
+        <a href="mailto:anntrecia.balendo@evsu.edu.ph">Email</a>
+        <a href="https://github.com/Shangg20" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{% static 'main/script.js' %}"></script>
+</body>
+</html>
