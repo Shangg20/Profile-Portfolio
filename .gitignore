@@ -1,24 +1,20 @@
-# Virtual environments
+$content = @"
 .venv/
 venv/
 env/
-
-# Environment secrets & local database
 .env
 .env.*
 !.env.example
 db.sqlite3
 db.sqlite3-journal
-
-# Collected static files & build artifacts
 staticfiles/
 media/
 *.log
-
-# Python cache & editor files
 __pycache__/
 *.py[cod]
 *$py.class
 *.egg-info/
 .vscode/
 .idea/
+"@
+[System.IO.File]::WriteAllText("$PWD\.gitignore", $content, [System.Text.UTF8Encoding]::new($false))
