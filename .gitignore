@@ -6,6 +6,7 @@ env/
 .env.*
 !.env.example
 db.sqlite3
+Github Repo & Live URL.txt
 db.sqlite3-journal
 staticfiles/
 media/
