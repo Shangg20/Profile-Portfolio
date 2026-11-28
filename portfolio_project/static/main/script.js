@@ -1,6 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const htmlEl = document.documentElement;
   const themeToggle = document.getElementById("themeToggle");
+  const themeIcon = themeToggle ? themeToggle.querySelector(".theme-icon") : null;
   const headerEl = document.querySelector(".site-header");
   const navLinks = document.querySelectorAll(".nav-links a");
   const sections = document.querySelectorAll("main section[id]");
@@ -11,12 +12,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 1. Dark / Light Theme Persistence
   function setTheme(theme) {
-    htmlEl.setAttribute("data-theme", theme);
-    localStorage.setItem(THEME_KEY, theme);
+    const isDark = theme === "dark";
+    htmlEl.setAttribute("data-theme", isDark ? "dark" : "light");
+    localStorage.setItem(THEME_KEY, isDark ? "dark" : "light");
+
+    if (themeIcon) {
+      themeIcon.textContent = isDark ? "☀" : "◐";
+    }
+
     if (themeToggle) {
+      themeToggle.setAttribute("aria-pressed", String(isDark));
       themeToggle.setAttribute(
         "aria-label",
-        theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
+        isDark ? "Switch to light mode" : "Switch to dark mode"
+      );
+      themeToggle.setAttribute(
+        "title",
+        isDark ? "Switch to light mode" : "Switch to dark mode"
       );
     }
   }
