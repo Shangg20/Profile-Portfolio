@@ -213,7 +213,7 @@
               <div class="project-meta-row">
                 <span class="project-index">03</span>
                 <div class="project-body">
-                  <p class="project-category">DESKTOP PROJECT</p>
+                  <p class="project-category">CLIENT PROJECT</p>
                   <h3 class="project-title">Find Odd One</h3>
                   <p class="project-desc">
                     A static desktop pattern-recognition game focused on visual discrimination and
@@ -314,12 +314,20 @@
       <a href="#top" class="brand-logo">ATB.</a>
       <p class="footer-credit">Designed and built by Ann Trecia Balendo.</p>
       <div class="footer-links">
-        <a href="mailto:anntrecia.balendo@evsu.edu.ph">Email</a>
         <a href="https://github.com/Shangg20" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="#top">Back to top ↑</a>
       </div>
     </div>
   </footer>
+
+  <dialog id="successDialog" class="success-dialog" aria-labelledby="successTitle" aria-describedby="successMessage">
+    <div class="success-dialog-content">
+      <p class="success-dialog-eyebrow">MESSAGE SENT</p>
+      <h2 id="successTitle" class="success-dialog-title">Thank you!</h2>
+      <p id="successMessage" class="success-dialog-message"></p>
+      <button id="closeSuccessDialog" type="button" class="success-dialog-close">Close</button>
+    </div>
+  </dialog>
 
   <script src="{% static 'main/script.js' %}"></script>
 </body>

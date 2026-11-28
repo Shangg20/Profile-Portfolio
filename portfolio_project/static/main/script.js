@@ -7,6 +7,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const sections = document.querySelectorAll("main section[id]");
   const contactForm = document.getElementById("contactForm");
   const formFeedback = document.getElementById("formFeedback");
+  const successDialog = document.getElementById("successDialog");
+  const successTitle = document.getElementById("successTitle");
+  const successMessage = document.getElementById("successMessage");
+  const closeSuccessDialog = document.getElementById("closeSuccessDialog");
+  let successDialogTimer;
 
   const THEME_KEY = "atb_portfolio_theme";
 
@@ -66,7 +71,7 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
-  // 3. Contact Form Validation & Alert Feedback
+  // 3. Contact Form Validation & Success Dialog
   if (contactForm && formFeedback) {
     contactForm.addEventListener("submit", (event) => {
       event.preventDefault();
@@ -92,10 +97,24 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
 
-      alert(`Thank you, ${name}! Your message has been received.`);
-      formFeedback.hidden = false;
-      formFeedback.textContent = `Message received from ${name} (${email}). Thank you for reaching out.`;
+      formFeedback.hidden = true;
+      successTitle.textContent = `Thank you, ${name}!`;
+      successMessage.textContent = "Your message has been received. I'll be in touch soon.";
+      successDialog.showModal();
+      successDialogTimer = window.setTimeout(() => {
+        if (successDialog.open) {
+          successDialog.close();
+        }
+      }, 3000);
       contactForm.reset();
+    });
+  }
+
+  if (successDialog && closeSuccessDialog) {
+    closeSuccessDialog.addEventListener("click", () => successDialog.close());
+    successDialog.addEventListener("close", () => {
+      window.clearTimeout(successDialogTimer);
+      contactForm.querySelector('[type="submit"]').focus();
     });
   }
 });
